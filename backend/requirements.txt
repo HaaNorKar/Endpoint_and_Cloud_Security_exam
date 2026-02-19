@@ -8,3 +8,5 @@ PyJWT==2.9.0
 passlib[bcrypt]==1.7.4
 cryptography==43.0.3
 sentry-sdk==2.19.2
+email-validator==2.1.1
+
